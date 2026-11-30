@@ -67,12 +67,12 @@ Slides and materials:
 
 **By the end of this workshop we would like to:**
 
-1.  **Articulate** what "genuine" interpersonal synchrony might mean, beyond two or more people perceiving the same things in a shared environment
+1.  **Articulate** what "genuine" interpersonal physiological synchrony might mean, beyond two or more people perceiving the same things in a shared environment
 2.  **Sketch** how synchrony could be both an *effect* and a *cause* of shared experience
 3.  **Identify** designs and analyses that could tell these accounts apart
 4.  **Leave** with new ideas, open questions, and possible collaborations
 
-**Ground rules:** no "wrong" disciplines, no jargon without explanation (ask!), disagreement is useful, we are *sketching*, not solving.
+**Ground rules:** no "wrong" disciplines, no jargon without explanation (ask!), disagreement is useful, we are *sketching* rather than solving.
 
 ## The problem domain {.navy background-color="#1B3668"}
 
@@ -94,17 +94,19 @@ Slides and materials:
 
 ## Synchrony is widely used as an indicator of social connections or relationship quality
 
+:::{.incremental}
 - Widely used as an index of **social connection**, rapport, and shared engagement
 - Shared experiences, such as **live music, film, or dance**, are a natural test case
-
+:::
 
 ## Why music? {.smaller}
 
+:::{.incremental}
 - Music is **temporally structured**: it supplies beat, meter, and phrasing that bodies and brains can track and engage with
+- The beat seems neither a fully subjective nor an objective property of music
 - Music is often experienced **together**: concerts, clubs, choirs, rituals
 - This makes it an ideal place to ask: *is synchrony a sign of being together, how well you are connected to someone, or just about hearing/seeing the same thing?*
-
-
+:::
 
 ## Interpersonal closeness vs level of interactivity 
 
@@ -131,6 +133,38 @@ There is **interpersonal coupling** that goes beyond mere shared information-dri
 
 If someone claps in front of you and you both lock onto that rhythm, is that trivial, or is it exactly what interaction is?
 
+## The temporal basis challenge
+
+“Empathy-giving elicited alpha, beta, and gamma synchrony in central and temporal areas”
+
+![](img/temporal_basis_challenge.png){fig-alt="Two oscillators with different frequencies drift in phase; with a common rhythm they hold a stable phase relative to it." fig-align="center" width="85%"}
+
+::: notes
+Synchrony requires a shared temporal basis. Without a common rhythm, phases drift. A shared rhythm (e.g., music) provides that basis, which is why music is both a great test case and a confound.
+:::
+
+## Example 1: The temporal basis challenge
+
+![](img/Yoon.png){fig-alt="" fig-align="center" width="85%"}
+
+Yoon, H., Choi, S. H., Kim, S. K., Kwon, H. B., Oh, S. M., Choi, J. W., ... & Park, K. S. (2019). Human heart rhythms synchronize while co-sleeping. Frontiers in physiology, 10, 190.
+
+
+::: notes
+The problem of finding a temporal basis with the example of the co-sleeping heart coherence study.
+:::
+
+## Example 2: The temporal basis challenge
+
+![](img/djalovski.png){fig-alt="Example paradimg Djalovski et al." fig-align="center" width="85%"}
+
+
+Djalovski, A., Dumas, G., Kinreich, S., & Feldman, R. (2021). Human attachments shape interbrain synchrony toward efficient performance of social goals. NeuroImage, 226, 117600.
+
+::: notes
+The same synchrony estimates can arise from different mechanisms. In Explanation 2 the shared environment is still there; what differs is the mutual adjustment between the two systems. This is the point we want groups to deliberate on.
+:::
+
 ## The shared perception challenge
 
 ![](img/shared_perception_challenge.png){fig-alt="Diagram contrasting common input only with genuine interaction. Both yield aligned phases." fig-align="center" width="85%"}
@@ -139,24 +173,27 @@ If someone claps in front of you and you both lock onto that rhythm, is that tri
 The same synchrony estimates can arise from different mechanisms. In Explanation 2 the shared environment is still there; what differs is the mutual adjustment between the two systems. This is the point we want groups to deliberate on.
 :::
 
-## The temporal basis challenge
 
-![](img/temporal_basis_challenge.png){fig-alt="Two oscillators with different frequencies drift in phase; with a common rhythm they hold a stable phase relative to it." fig-align="center" width="85%"}
+## Genuine versus trivial physiological synchrony
 
-::: notes
-Synchrony requires a shared temporal basis. Without a common rhythm, phases drift. A shared rhythm (e.g., music) provides that basis, which is why music is both a great test case and a confound.
-:::
+* Trivial synchrony:
+  1. If it follows deterministically from the shared environment
+  2. Is not constrained by social factors
+  3. ??
+
+## Explanatory mode mixing {.smaller}
+* Many accounts say synchrony **causes** aspects of social interaction (e.g., empathy, alliance). Others treat it as a **result** of interaction. 
+* What does the explaining (explanans) and what is explained (explanandum) is often mixed in this field.
 
 ## A theoretical paradox {.smaller}
 
-Many accounts say synchrony **causes** aspects of social interaction (e.g., empathy, alliance). Others treat it as a **result** of interaction.
+Even if we simply treat physiological synchrony to be caused by the interaction, another issue seems to arise that may explain this emphasis **on going beyond** the environment.
 
 - For something to be a **cause**, it must be separable from what it causes (no thing causes itself)
 - So synchrony would need to be something *over and above* the social interaction
-- Yet synchrony seems impossible to understand **without** the interaction through which it arises
+- Yet synchrony cannot be understood *without the social interaction*
 
 **How can synchrony cause the very thing it cannot be separated from?**
-
 
 <p class="small">
 
