@@ -30,22 +30,22 @@ editor:
      -->
 ```
 
-## Welcome {.smaller}
+## Welcome {.welcome}
 
 :::: {.columns}
-::: {.column width="60%"}
+::: {.column width="62%"}
 - **Wim Pouw**, Tilburg University, Dept. of Computational Cognitive Science
 - **Travis J. Wiltshire**, Tilburg University, Dept. of Computational Cognitive Science
 - 90 minutes: short talk, a shared listening experience, **two breakout groups**, and a joint discussion
 - You do **not** need to know signal processing or neuroscience: bring your own field's perspective
 :::
 
-::: {.column width="40%"}
+::: {.column width="38%"}
 Slides and materials:
 
 <https://travisjwiltshire.github.io/MPI.EA.synchrony.workshop.2026/>
 
-![Scan for the slides](img/slides-qr.png){fig-align="center" width="260"}
+![Scan for the slides](img/slides-qr.png){fig-align="center" width="190"}
 
 <p class="small">Repository: <https://github.com/travisjwiltshire/MPI.EA.synchrony.workshop.2026></p>
 :::
@@ -80,6 +80,8 @@ Slides and materials:
 4.  **Leave** with new ideas, open questions, and possible collaborations
 
 **Ground rules:** no "wrong" disciplines, no jargon without explanation (ask!), disagreement is useful, we are *sketching* rather than solving.
+
+## Attibution to Andrea and Marijn HERE
 
 ## The problem domain {.navy background-color="#1B3668"}
 
@@ -261,7 +263,7 @@ Let's form two mixed background groups, roughly equal size.
 ## Group 1: Conceptualization (Wim) {.smaller}
 
 ::: activity
-[30 min · discuss, write down a few points{.activity-title}
+[30 min · discuss, write down a few points]{.activity-title}
 
 **Synchrony as both cause and effect.** It emerges from shared information processing; under what conditions does it feed back and become a cause of subsequent shared experience or behavior?
 
@@ -333,22 +335,16 @@ Sketches, arrows, and half-sentences are fine. We will collect the notes after t
 
 ## Wrap-up {.smaller}
 
-- **Open questions**: what did we not resolve?
-- **Next steps**: how might we take this forward (short position paper? joint design? shared data?)
-- **Collaborations**: who is interested in continuing the conversation?
+- What "genuine" interpersonal physiological synchrony might mean, beyond two or more people perceiving the same things in a shared environment and what the temporal basis for it might be
+- Developed new ideas, open questions, and possible collaborations (similar issues in your field?)
 
-Contact: 
-- Wim Pouw 
+**Contact**
 
-- Travis J. Wiltshire
-{{< fa envelope >}}
-[t.j.wiltshire\@tilburguniversity.edu](mailto:t.j.wiltshire@tilburguniversity.edu)
-
-{{< fa brands bluesky >}}
-[\@tjwiltshire.bsky.social](https://bsky.app/profile/tjwiltshire.bsky.social))
+- Wim Pouw [ADD DETAILS]
+- Travis J. Wiltshire: {{< fa envelope >}} [t.j.wiltshire\@tilburguniversity.edu](mailto:t.j.wiltshire@tilburguniversity.edu) · {{< fa brands bluesky >}} [\@tjwiltshire.bsky.social](https://bsky.app/profile/tjwiltshire.bsky.social)
 
 
-## Appendix: measuring synchrony {.navy background-color="#1B3668"}
+## Appendices {.navy background-color="#1B3668"}
 
 ## Glossary for non-specialists {.smaller}
 
@@ -365,14 +361,14 @@ Contact:
 ## Coordination is time-varying and multiscale {.smaller}
 
 :::: {.columns}
-::: {.column width="50%"}
+::: {.column width="60%"}
 - Coordination is **not constant**: it rises and falls over a session
 - It occurs at **multiple timescales** (fast to slow)
 - Averages (mean correlation, one coherence number) can hide **when** and **at which scale** it occurs
 - Examples: movement rhythms linked to **rapport** (Fujiwara et al., 2020); coordination at specific timescales predicted team problem-solving (Wiltshire et al., 2019)
 :::
 
-::: {.column width="50%"}
+::: {.column width="40%"}
 ![Wiltshire et al. (2019)](img/wav-coh-teams-wiltshire.jpg){fig-alt="Wavelet coherence of teams over time and scale"}
 :::
 ::::
@@ -381,10 +377,20 @@ Contact:
 
 ![Hamilton et al. (2026)](img/timescales-sync-hamilton.jpg){fig-align="center" width="80%"}
 
+## pyspi
+![Cliff, O. M., Bryant, A. G., Lizier, J. T., Tsuchiya, N., & Fulcher, B. D. (2023). Unifying pairwise interactions in complex dynamics. Nature Computational Science, 3(10), 883-893.](img/cliff.PNG)
+
+## Multisyncpy
+![Hudson, D., Wiltshire, T. J., & Atzmueller, M. (2023). multiSyncPy: A Python package for assessing multivariate coordination dynamics. Behavior Research Methods, 55(2), 932-962.](img/multisync.png)
+
+
+
 
 ## References {.smaller .scrollable}
 
 ::: {.small .refs}
+Cliff, O. M., Bryant, A. G., Lizier, J. T., Tsuchiya, N., & Fulcher, B. D. (2023). Unifying pairwise interactions in complex dynamics. *Nature Computational Science, 3*(10), 883-893.
+
 daSilva, E. B., & Wood, A. (2025). How and why people synchronize: An integrated perspective. *Personality and Social Psychology Review, 29*(2), 159-187.'
 
 De Felice, S., Chand, T., Croy, I., Engert, V., Goldstein, P., Holroyd, C. B., ... & Vrticka, P. (2025). Relational neuroscience: Insights from hyperscanning research. *Neuroscience & Biobehavioral Reviews, 169*, 105979.
@@ -394,6 +400,8 @@ Fujiwara, K., Kimura, M., & Daibo, I. (2020). Rhythmic features of movement sync
 Hamilton, A. (2021). Hyperscanning: beyond the hype. *Neuron, 109*(3), 404-407.
 
 Hamilton, A., Southgate, V., Miskowiak, K., Bjertrup, A. J., Lomoriello, A. S., De Felice, S., ... & Konvalinka, I. (2026). Rhythms of interaction: the timescales of social coordination and why they matter. *Neuroscience & Biobehavioral Reviews*, 106827.
+
+Hudson, D., Wiltshire, T. J., & Atzmueller, M. (2023). multiSyncPy: A Python package for assessing multivariate coordination dynamics. *Behavior Research Methods, 55*(2), 932-962.
 
 Juarrero, A. (2023). *Context changes everything: How constraints create coherence*. MIT Press.
 
