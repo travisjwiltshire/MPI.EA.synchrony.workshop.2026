@@ -6,7 +6,7 @@ date: "December 2, 2026"
 format:
   revealjs:
     theme: [default, workshop.scss]
-    logo: img/tilburg-logo.png
+    logo: assets/tilburg-logo.png
     slide-number: true
     transition: fade
     footer: "MPI-EA Frankfurt 2026 · Synchrony Workshop"
@@ -45,7 +45,7 @@ Slides and materials:
 
 <https://travisjwiltshire.github.io/MPI.EA.synchrony.workshop.2026/>
 
-![Scan for the slides](img/slides-qr.png){fig-align="center" width="190"}
+![Scan for the slides](assets/slides-qr.png){fig-align="center" width="190"}
 
 <p class="small">Repository: <https://github.com/travisjwiltshire/MPI.EA.synchrony.workshop.2026></p>
 :::
@@ -81,7 +81,20 @@ Slides and materials:
 
 **Ground rules:** no "wrong" disciplines, no jargon without explanation (ask!), disagreement is useful, we are *sketching* rather than solving.
 
-## Attibution to Andrea and Marijn HERE
+## Based on work with
+
+:::: {.columns style="text-align:center;"}
+::: {.column width="50%"}
+![](assets/headshots/AndreaGonzalezSanchez.jpg){style="width:220px; height:220px; object-fit:cover; border-radius:50%;"}
+
+Andrea González Sánchez
+:::
+::: {.column width="50%"}
+![](assets/headshots/MarijnHafkamp.webp){style="width:220px; height:220px; object-fit:cover; border-radius:50%;"}
+
+Marijn Hafkamp
+:::
+::::
 
 ## The problem domain {.navy background-color="#1B3668"}
 
@@ -89,7 +102,7 @@ Slides and materials:
 
 - The temporal coupling of activity between two or more people, which can have different forms.
 
-![](img/dasilva.jpg){fig-alt="daSilva & Wood, 2025" fig-align="center" width="85%"}
+![](assets/dasilva.jpg){fig-alt="daSilva & Wood, 2025" fig-align="center" width="85%"}
 
 ## Synchrony also occurs at different levels  {.smaller}
 
@@ -119,7 +132,7 @@ Slides and materials:
 
 ## Interpersonal closeness vs level of interactivity 
 
-![](img/defelice_1.jpg){fig-alt="De Felice et al., 2025" fig-align="center" width="85%"}
+![](assets/defelice_1.jpg){fig-alt="De Felice et al., 2025" fig-align="center" width="85%"}
 
 
 ## The central question
@@ -146,7 +159,7 @@ If someone claps in front of you and you both lock onto that rhythm, is that tri
 
 “Empathy-giving elicited alpha, beta, and gamma synchrony in central and temporal areas”
 
-![](img/temporal_basis_challenge.png){fig-alt="Two oscillators with different frequencies drift in phase; with a common rhythm they hold a stable phase relative to it." fig-align="center" width="85%"}
+![](assets/temporal_basis_challenge.png){fig-alt="Two oscillators with different frequencies drift in phase; with a common rhythm they hold a stable phase relative to it." fig-align="center" width="85%"}
 
 ::: notes
 Synchrony requires a shared temporal basis. Without a common rhythm, phases drift. A shared rhythm (e.g., music) provides that basis, which is why music is both a great test case and a confound.
@@ -154,7 +167,7 @@ Synchrony requires a shared temporal basis. Without a common rhythm, phases drif
 
 ## Example 1: The temporal basis challenge
 
-![](img/Yoon.png){fig-alt="" fig-align="center" width="85%"}
+![](assets/Yoon.png){fig-alt="" fig-align="center" width="85%"}
 
 Yoon, H., Choi, S. H., Kim, S. K., Kwon, H. B., Oh, S. M., Choi, J. W., ... & Park, K. S. (2019). Human heart rhythms synchronize while co-sleeping. Frontiers in physiology, 10, 190.
 
@@ -165,7 +178,7 @@ The problem of finding a temporal basis with the example of the co-sleeping hear
 
 ## Example 2: The temporal basis challenge
 
-![](img/djalovski.png){fig-alt="Example paradimg Djalovski et al." fig-align="center" width="85%"}
+![](assets/djalovski.png){fig-alt="Example paradassets Djalovski et al." fig-align="center" width="85%"}
 
 
 Djalovski, A., Dumas, G., Kinreich, S., & Feldman, R. (2021). Human attachments shape interbrain synchrony toward efficient performance of social goals. NeuroImage, 226, 117600.
@@ -176,7 +189,7 @@ The same synchrony estimates can arise from different mechanisms. In Explanation
 
 ## The shared perception challenge
 
-![](img/shared_perception_challenge.png){fig-alt="Diagram contrasting common input only with genuine interaction. Both yield aligned phases." fig-align="center" width="85%"}
+![](assets/shared_perception_challenge.png){fig-alt="Diagram contrasting common input only with genuine interaction. Both yield aligned phases." fig-align="center" width="85%"}
 
 ::: notes
 The same synchrony estimates can arise from different mechanisms. In Explanation 2 the shared environment is still there; what differs is the mutual adjustment between the two systems. This is the point we want groups to deliberate on.
@@ -188,7 +201,7 @@ The same synchrony estimates can arise from different mechanisms. In Explanation
 * Trivial synchrony:
   1. If it follows deterministically from the shared environment
   2. Is not constrained by social factors
-  3. ??
+  3. ... 
 
 ## Explanatory mode mixing {.smaller}
 * Many accounts say synchrony **causes** aspects of social interaction (e.g., empathy, alliance). Others treat it as a **result** of interaction. 
@@ -358,6 +371,20 @@ Sketches, arrows, and half-sentences are fine. We will collect the notes after t
 | **Epiphenomenon** | Something that accompanies a process without causing anything |
 | **Surrogate data** | Shuffled or re-paired data used to ask how much synchrony chance alone would give |
 
+## Causality {.smaller}
+- **Efficient cause**: Billiard ball-type of causality
+- **Circular causality**: A and B influence and sustain each other's states over time, difficult to explicate
+- **Context-independent constraints**: Gravity may be a constraint on the motion of billiard balls, but it is not dependent on the context of the billiard game 
+- **Context-dependent constraint**: The rules of the billiard game may constrain how the motion of the balls evolves even though it is not an efficient cause of the motion.
+...
+
+<p class="small">
+
+Juarrero (2023), *Context Changes Everything*.
+
+</p>
+
+
 ## Coordination is time-varying and multiscale {.smaller}
 
 :::: {.columns}
@@ -369,19 +396,19 @@ Sketches, arrows, and half-sentences are fine. We will collect the notes after t
 :::
 
 ::: {.column width="40%"}
-![Wiltshire et al. (2019)](img/wav-coh-teams-wiltshire.jpg){fig-alt="Wavelet coherence of teams over time and scale"}
+![Wiltshire et al. (2019)](assets/wav-coh-teams-wiltshire.jpg){fig-alt="Wavelet coherence of teams over time and scale"}
 :::
 ::::
 
 ## Timescales of synchrony in brain and behavior
 
-![Hamilton et al. (2026)](img/timescales-sync-hamilton.jpg){fig-align="center" width="80%"}
+![Hamilton et al. (2026)](assets/timescales-sync-hamilton.jpg){fig-align="center" width="80%"}
 
 ## pyspi
-![Cliff, O. M., Bryant, A. G., Lizier, J. T., Tsuchiya, N., & Fulcher, B. D. (2023). Unifying pairwise interactions in complex dynamics. Nature Computational Science, 3(10), 883-893.](img/cliff.PNG)
+![Cliff, O. M., Bryant, A. G., Lizier, J. T., Tsuchiya, N., & Fulcher, B. D. (2023). Unifying pairwise interactions in complex dynamics. Nature Computational Science, 3(10), 883-893.](assets/cliff.PNG)
 
 ## Multisyncpy
-![Hudson, D., Wiltshire, T. J., & Atzmueller, M. (2023). multiSyncPy: A Python package for assessing multivariate coordination dynamics. Behavior Research Methods, 55(2), 932-962.](img/multisync.png)
+![Hudson, D., Wiltshire, T. J., & Atzmueller, M. (2023). multiSyncPy: A Python package for assessing multivariate coordination dynamics. Behavior Research Methods, 55(2), 932-962.](assets/multisync.png)
 
 
 
@@ -424,4 +451,4 @@ Wiltshire, T. J. & Pouw, W. (2026, December 2). *Brains, bodies, and beats: Maki
 - Live slides: <https://travisjwiltshire.github.io/MPI.EA.synchrony.workshop.2026/>
 - Please attribute the authors when reusing or adapting these slides, and link back to the source above
 - Third-party figures and quoted material remain under their original licences and credits
-- Questions or corrections are welcome: [t.j.wiltshire\@tilburguniversity.edu](mailto:t.j.wiltshire@tilburguniversity.edu)
+- Questions or corrections are welcome: [t.j.wiltshire\@tilburguniversity.edu](mailto:t.j.wiltshire@tilburguniversity.edu) / [w.pouw\@tilburguniversity.edu](mailto:w.pouw@tilburguniversity.edu)
