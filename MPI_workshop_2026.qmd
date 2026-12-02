@@ -43,7 +43,6 @@ editor:
 ::: {.column width="38%"}
 Slides and materials:
 
-<https://travisjwiltshire.github.io/MPI.EA.synchrony.workshop.2026/>
 
 ![Scan for the slides](assets/slides-qr.png){fig-align="center" width="190"}
 
@@ -116,19 +115,15 @@ Marijn Hafkamp
 
 ## Synchrony is widely used as an indicator of social connections or relationship quality
 
-:::{.incremental}
 - Widely used as an index of **social connection**, rapport, and shared engagement
 - Shared experiences, such as **live music, film, or dance**, are a natural test case
-:::
 
 ## Why music? {.smaller}
 
-:::{.incremental}
 - Music is **temporally structured**: it supplies beat, meter, and phrasing that bodies and brains can track and engage with
 - The beat seems neither a fully subjective nor an objective property of music
 - Music is often experienced **together**: concerts, clubs, choirs, rituals
 - This makes it an ideal place to ask: *is synchrony a sign of being together, how well you are connected to someone, or just about hearing/seeing the same thing?*
-:::
 
 ## Interpersonal closeness vs level of interactivity 
 
@@ -353,7 +348,7 @@ Sketches, arrows, and half-sentences are fine. We will collect the notes after t
 
 **Contact**
 
-- Wim Pouw [ADD DETAILS]
+- Wim Pouw - www.wimpouw.com
 - Travis J. Wiltshire: {{< fa envelope >}} [t.j.wiltshire\@tilburguniversity.edu](mailto:t.j.wiltshire@tilburguniversity.edu) · {{< fa brands bluesky >}} [\@tjwiltshire.bsky.social](https://bsky.app/profile/tjwiltshire.bsky.social)
 
 
