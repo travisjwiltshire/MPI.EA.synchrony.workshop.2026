@@ -135,7 +135,7 @@ Marijn Hafkamp
 ![](assets/defelice_1.jpg){fig-alt="De Felice et al., 2025" fig-align="center" width="85%"}
 
 
-## The central question
+## The central question {.smaller}
 
 :::: {.columns}
 ::: {.column width="50%"}
